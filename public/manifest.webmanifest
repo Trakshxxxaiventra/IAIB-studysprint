@@ -1,0 +1,32 @@
+{
+  "name": "StudySprint — Study tracker, flashcards & AI coach",
+  "short_name": "StudySprint",
+  "description": "Know where your study time goes: a 7-day dashboard, spaced-repetition flashcards, a Pomodoro timer that logs itself, an AI study coach, AI-generated flashcards and study plans, deep insights. Works offline, no login needed.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

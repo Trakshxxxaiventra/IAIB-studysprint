@@ -1,0 +1,24 @@
+// StudySprint cloud schema - one table, one unique index, two endpoints.
+// The whole client snapshot is stored as a JSON payload keyed by a 6-character
+// backup code. Last write wins (Section 4.5 of the blueprint).
+//
+// Note on the generator: the blueprint pins Prisma 7. In Prisma 7 the legacy
+// "prisma-client-js" generator no longer exists - the supported generator is
+// "prisma-client" with a driver adapter (@prisma/adapter-pg). The Backup model
+// itself is unchanged from the blueprint.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Backup {
+  id        BigInt   @id @default(autoincrement())
+  code      String   @unique
+  payload   Json
+  updatedAt DateTime @updatedAt
+}
